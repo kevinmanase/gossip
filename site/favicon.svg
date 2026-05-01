@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="the room">
+  <rect width="64" height="64" rx="14" fill="#020617" />
+  <path
+    d="M17 20h30v18c0 5.52-4.48 10-10 10H17V20Z"
+    fill="#f6f1e8"
+  />
+  <path d="M25 29h16M25 37h10" stroke="#020617" stroke-width="4" stroke-linecap="round" />
+</svg>

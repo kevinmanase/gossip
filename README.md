@@ -31,6 +31,17 @@ and issue tracking.
 
 See [CHANGELOG.md](CHANGELOG.md) for public release history.
 
+## Landing Page
+
+The public landing page is a static site in [site](site). It is intentionally
+kept separate from the private product source.
+
+Cloudflare Pages settings:
+
+- Build command: leave blank
+- Build output directory: `site`
+- Root directory: repository root
+
 ## Issues
 
 Use GitHub Issues for public, non-sensitive bug reports and feature requests.
